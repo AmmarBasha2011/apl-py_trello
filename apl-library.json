@@ -1,20 +1,20 @@
 {
-  "name": "py_trello",
-  "package": "py-trello",
-  "version": "1.0.0",
-  "title": "مكتبة py_trello — مكتبة test للغة APL للغة APL",
-  "description": "مكتبة test للغة APL. كلمات عربية للغة APL تلف حزمة test.",
-  "entry": "py_trello_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "py-trello"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "py_trello"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-py_trello"
+ "name": "py_trello",
+ "package": "py-trello",
+ "version": "1.0.0",
+ "title": "مكتبة py_trello للغة APL",
+ "description": "مكتبة test للغة APL. كلمات عربية للغة APL تلف حزمة test.",
+ "entry": "py_trello_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "py-trello"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "py_trello"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-py_trello"
 }
